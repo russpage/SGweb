@@ -3,25 +3,25 @@
     "subtitle": "Burnt Almond Fudge. Canadian Vanilla. Caramel Cashew. Malted Milk. The 1929 Legacy Flight starts here."
   },
   "seasonal": {
-    "label": "Limited Time · Fall 2026",
+    "label": "Limited Time · Winter 2026",
     "flavors": [
       {
-        "name": "Apple Pie a la Mode",
-        "description": "Apple pie ice cream seasoned with cinnamon and sprinkled with chunks of graham cracker pie crust.",
-        "image": "images/flavors/apple-pie-a-la-mode.webp",
+        "name": "Peppermint Chocolate Spray",
+        "description": "Cool, creamy peppermint ice cream with a spray of fine chocolate flecks in every bite.",
+        "image": "images/flavors/peppermint-chocolate-spray.webp",
         "tag": "Seasonal"
       },
       {
-        "name": "Pumpkin Pie",
-        "description": "Creamy pumpkin spice ice cream swirled with warm cinnamon and nutmeg, packed with crunchy Biscoff cookie pieces for a buttery, spiced finish.",
-        "image": "images/flavors/pumpkin-pie.webp",
+        "name": "Hot Cocoa",
+        "description": "Rich hot chocolate ice cream with marshmallow pieces and chocolate chunks. A cup of cocoa you can scoop.",
+        "image": "images/flavors/hot-cocoa.webp",
         "tag": "Seasonal"
       },
       {
-        "name": "Coconut Horchata",
-        "description": "Dairy-free coconut horchata ice cream infused with cinnamon and vanilla, delivering a rich, refreshing twist on the classic Mexican favorite.",
-        "image": "images/flavors/coconut-horchata.webp",
-        "tag": "Dairy Free · Seasonal"
+        "name": "Pralines and Cream",
+        "description": "Creamy vanilla ice cream loaded with buttery praline pecan pieces.",
+        "image": "images/flavors/pralines-and-cream.webp",
+        "tag": "Seasonal"
       }
     ]
   },
