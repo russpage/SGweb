@@ -307,61 +307,6 @@
       "categories": "chocolate",
       "badges": [],
       "menuName": "Mint Brownie"
-    },
-    {
-      "name": "Apple Pie a la Mode",
-      "description": "Apple pie ice cream seasoned with cinnamon and sprinkled with chunks of graham cracker pie crust.",
-      "image": "images/flavors/apple-pie-a-la-mode.webp",
-      "alt": "Apple Pie a la Mode",
-      "categories": "seasonal",
-      "badges": [
-        {
-          "style": "red",
-          "label": "New"
-        },
-        {
-          "style": "seasonal",
-          "label": "Seasonal"
-        }
-      ]
-    },
-    {
-      "name": "Pumpkin Pie",
-      "description": "Creamy pumpkin spice ice cream swirled with warm cinnamon and nutmeg, packed with crunchy Biscoff cookie pieces for a buttery, spiced finish.",
-      "image": "images/flavors/pumpkin-pie.webp",
-      "alt": "Pumpkin Pie",
-      "categories": "seasonal",
-      "badges": [
-        {
-          "style": "red",
-          "label": "New"
-        },
-        {
-          "style": "seasonal",
-          "label": "Seasonal"
-        }
-      ]
-    },
-    {
-      "name": "Coconut Horchata",
-      "description": "Dairy-free coconut horchata ice cream infused with cinnamon and vanilla, delivering a rich, refreshing twist on the classic Mexican favorite.",
-      "image": "images/flavors/coconut-horchata.webp",
-      "alt": "Coconut Horchata",
-      "categories": "seasonal",
-      "badges": [
-        {
-          "style": "red",
-          "label": "New"
-        },
-        {
-          "style": "dairyfree",
-          "label": "Dairy Free"
-        },
-        {
-          "style": "seasonal",
-          "label": "Seasonal"
-        }
-      ]
     }
   ],
   "featured": [
